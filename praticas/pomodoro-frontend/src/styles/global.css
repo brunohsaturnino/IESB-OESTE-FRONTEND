@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+
+:root {
+  /* Escala de cinzas — Dark: Preto com subtom verde */
+  --gray-100: #c8f0c0;
+  --gray-200: #55aa44;
+  --gray-300: #226a22;
+  --gray-400: #002e00;
+  --gray-500: #001e00;
+  --gray-600: #001400;
+  --gray-700: #000e00;
+  --gray-800: #000800;
+  --gray-900: #000500;
+
+  /* Cores principais — Verde Neon */
+  --primary-light: #aaff66;
+  --primary: #00cc44;
+  --primary-dark: #007722;
+
+  /* Links */
+  --link-color: #00ff88;
+  --link-hover: #88ff00;
+
+  /* Status */
+  --warning: #eeff00;
+  --success: #00cc44;
+  --info: #0088ff;
+  --error: #ff2a2a;
+
+  /* Contrastes */
+  --text-over-primary: #000500;
+  --text-over-primary-dark: #000500;
+  --text-over-primary-light: #000500;
+  --text-over-success: #000500;
+  --text-over-warning: #000500;
+  --text-over-error: #ffffff;
+  --text-over-info: #000500;
+
+  /* Semânticas */
+  --text-default: var(--gray-100);
+  --text-muted: var(--gray-300);
+  --disabled: var(--gray-400);
+  --text-disabled: var(--gray-500);
+
+  /* Fontes */
+  --font-display: 'Orbitron', 'Share Tech Mono', monospace;
+  --font-mono: 'Share Tech Mono', monospace;
+
+  /* Neon verde/azul/amarelo */
+  --neon-primary:  0 0 8px #00cc44, 0 0 20px #00cc44, 0 0 45px #00aa2266;
+  --neon-warning:  0 0 8px #eeff00, 0 0 20px #eeff00, 0 0 40px #ccdd0055;
+  --neon-success:  0 0 8px #00cc44, 0 0 20px #00cc44, 0 0 40px #00aa2255;
+  --neon-info:     0 0 8px #0088ff, 0 0 20px #0088ff, 0 0 40px #0055dd55;
+
+  /* Timer — Amarelo brilhando */
+  --timer-color: #eeff00;
+  --timer-glow:  0 0 10px #eeff00, 0 0 25px #ccdd00, 0 0 55px #aaaa0044;
+
+  --border-accent: 1px solid #00cc4433;
+
+  /* Scanlines verde */
+  --scanlines: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 3px,
+    rgba(0, 204, 68, 0.03) 3px,
+    rgba(0, 204, 68, 0.03) 4px
+  );
+}
+
+:root[data-theme='light'] {
+  /* Escala de cinzas — Light: Papel branco / terminal azul */
+  --gray-100: #000f2a;
+  --gray-200: #001a44;
+  --gray-300: #003388;
+  --gray-400: #0055bb;
+  --gray-500: #6688cc;
+  --gray-600: #99aadd;
+  --gray-700: #c0ccee;
+  --gray-800: #dde6f8;
+  --gray-900: #eaf0fc;
+
+  --text-default: var(--gray-100);
+  --text-muted: var(--gray-300);
+  --disabled: var(--gray-500);
+  --text-disabled: var(--gray-600);
+
+  /* Cores principais — Azul Elétrico */
+  --primary-light: #44aaff;
+  --primary: #0066dd;
+  --primary-dark: #004499;
+
+  --link-color: #0055bb;
+  --link-hover: #0088ff;
+
+  /* Status Azul/Amarelo */
+  --warning: #ddcc00;
+  --success: #0099aa;
+  --info: #0066cc;
+  --error: #cc2200;
+
+  --text-over-primary: #000f2a;
+  --text-over-primary-dark: #000f2a;
+  --text-over-primary-light: #000f2a;
+  --text-over-success: #000f2a;
+  --text-over-warning: #000f2a;
+  --text-over-error: #ffffff;
+  --text-over-info: #000f2a;
+
+  /* Neon azul suave */
+  --neon-primary: 0 0 4px #0066dd66, 0 0 12px #0044bb33;
+  --neon-warning: 0 0 4px #ddcc0066, 0 0 12px #bbaa0033;
+  --neon-success: 0 0 4px #0099aa66, 0 0 12px #007788 33;
+  --neon-info:    0 0 4px #0066cc66, 0 0 12px #00449933;
+
+  /* Timer — Amarelo fosforescente */
+  --timer-color: #cccc00;
+  --timer-glow:  0 0 6px #cccc0066, 0 0 18px #aaaa00 33, 0 0 30px #88880022;
+
+  --border-accent: 1px solid #0066dd33;
+
+  /* Scanlines azuis suavíssimas */
+  --scanlines: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 3px,
+    rgba(0, 100, 200, 0.025) 3px,
+    rgba(0, 100, 200, 0.025) 4px
+  );
+}
+
+.form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2.4rem;
+  width: 100%;
+}
+
+.formRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.8rem;
+  width: 100%;
+  text-align: center;
+}
+
+/* Label do input ("task") */
+.formRow label {
+  font-family: var(--font-mono);
+  font-size: 1.6rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Texto de info ("Descanso por 10min") */
+.formRow p,
+.formRow small {
+  font-family: var(--font-mono);
+  font-size: 1.8rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.formRow strong {
+  color: var(--primary);
+  font-family: var(--font-display);
+  text-shadow: var(--neon-primary);
+}
+
+/* Mensagem de erro nos forms */
+.formError {
+  color: var(--error);
+  font-family: var(--font-mono);
+  font-size: 1.4rem;
+  margin-top: 0.5rem;
+  display: block;
+  text-align: center;
+  text-shadow: 0 0 8px color-mix(in srgb, var(--error) 40%, transparent);
+}
+
+/* Descrição das páginas */
+.pageDescription {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 1.6rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  letter-spacing: 0.05em;
+}
